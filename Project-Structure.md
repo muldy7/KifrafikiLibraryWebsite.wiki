@@ -9,3 +9,5 @@ This website is currently built with the following apps:
 5. vocabulary - for creating and storing user's vocabulary lists 
 
 Each of these apps are explained in greater detail in their own sections. 
+
+[in progress]
